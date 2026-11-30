@@ -5,7 +5,7 @@ description: Suggest a project for the hackathon-style breakout sessions during 
 
 title: "[Project]: "
 body:
- - type: markdown
+  - type: markdown
     attributes:
       value: |
         Have an idea for a collaborative project during Data Science Days 2027? We'd love to hear it! Your proposal does not need to be a complete project plan. The aim is to provide a starting point for discussion and collaboration. Note: Only include information suitable for a public GitHub issue.
