@@ -1,14 +1,14 @@
 # Issue template for proposing a project for the Data Science Days 2027.
 ---
 name: Breakout group project idea
-description: Suggest a project idea for the hackathon-style breakout sessions during the [Data Science Days 2027](https://www.scilifelab.se/event/data-science-days-2027/), for groups of 6-10 people with support from peers from across SciLifeLab’s platforms and the Data centre.
+description: Suggest a project idea for the hackathon-style breakout sessions during the Data Science Days 2027 (for groups of 6-10 people across SciLifeLab platforms & Data centre).
 
 title: "[Project idea]: "
 body:
   - type: markdown
     attributes:
       value: |
-        Have an idea for a collaborative project during Data Science Days 2027? We'd love to hear it! Your proposal does not need to be a complete project plan. The aim is to provide a starting point for discussion and collaboration. Note: Only include information suitable for a public GitHub issue.
+        Have an idea for a collaborative project during [Data Science Days 2027](https://www.scilifelab.se/event/data-science-days-2027/)? We'd love to hear it! Your proposal does not need to be a complete project plan. The aim is to provide a starting point for discussion and collaboration, for groups of 6-10 people with support from peers from across SciLifeLab’s platforms and the Data centre. Note: Only include information suitable for a public GitHub issue.
 
   - type: textarea
     id: summary
