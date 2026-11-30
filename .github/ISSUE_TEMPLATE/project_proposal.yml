@@ -1,18 +1,20 @@
 # Issue template for proposing a project for the Data Science Days 2027.
 ---
 name: Project Proposal
-description: Suggest a project for the hackathon-style breakout sessions during the Data Science Days 2027.
+description: Suggest a project for the hackathon-style breakout sessions during the Data Science Days 2027. 
 
 title: "[Project]: "
 body:
+ - type: markdown
+    attributes:
+      value: |
+        Have an idea for a collaborative project during Data Science Days 2027? We'd love to hear it! Your proposal does not need to be a complete project plan. The aim is to provide a starting point for discussion and collaboration. Note: Only include information suitable for a public GitHub issue.
   - type: textarea
     id: summary
     attributes:
       label: Project summary
       description: |
-        - What would the participants work on? 
-        - What problem would it solve? 
-        - Who would this benefit? 
+        Briefly describe your project in 3–5 sentences. What problem would it address? What would participants work on together? Who would benefit?
     validations:
       required: true
   
@@ -20,7 +22,8 @@ body:
     id: theme
     attributes:
       label: Theme
-      description: Which theme would this project be a part of?
+      description: Select the theme that best fits your project. It is fine if your project spans several themes but it will help allocating space at the venue.
+Reproducible workflows & software development
       options:
         - "Reproducible workflows & software development"
         - "AI and automation for data science"
@@ -34,8 +37,8 @@ body:
   - type: textarea
     id: outcome
     attributes:
-      label: Project outcome
-      description: Achievables / concrete outcomes that the group works toward during the event. 
+      label: Expected project outcomes
+      description: What tangible results could the group realistically produce by the end of the event? These could include prototypes, software, documentation, workflows or recommendations. 
       placeholder: E.g. "A GitHub workflow published to the GitHub Actions marketplace."
     validations:
       required: true
@@ -43,10 +46,9 @@ body:
   - type: textarea
     id: tasks
     attributes:
-      label: Tasks
+      label: Example tasks
       description: |
-        List examples of concrete and actionable things to do during the project.
-        This will help the organisers and possible participants understand the scope of the project,
+        Suggest 3–5 concrete activities that participants could work on during the event. This will help the organisers and participants understand the scope of the idea,
         and make it easier to get started.
     validations:
       required: true
@@ -54,11 +56,27 @@ body:
   - type: textarea
     id: skills
     attributes:
-      label: Useful skills
-      description: Programming languages, tools, or domain knowledge which could be useful
+      label: Useful skills and knowledge
+      description: What programming languages, tools, technical skills or domain knowledge might be useful? Indicate whether any skills are essential or whether participants can learn as they go.
     validations:
       required: false
-  
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Existing resources and starting point
+      description: Are there existing repositories, datasets, tools, documentation or previous workshops/instructions that this proposal could build on?
+    validations:
+      required: false
+
+  - type: textarea
+    id: prereq
+    attributes:
+      label: Preparation and prerequisites
+      description: Is there anything participants should bring or prepare before the event? Are there any software, data or infrastructure access requirements?
+    validations:
+      required: false
+      
   - type: dropdown
     id: lead
     attributes: 
@@ -67,13 +85,15 @@ body:
         - "Yes, I can lead it"
         - "Yes, I can co-lead it (name them below)"
         - "No, I'd like someone else to lead it"
+        - "I’m not sure yet"
     validations:
       required: true
       
-  - type: input
+  - type: textarea
     id: contact
     attributes:
-      label: Co-lead or other contacts 
+      label: Co-leads or other contacts
+      description: List potential collaborators or co-leads, with their permission, or platforms / roles that you would like to be connected with. Only include information suitable for a public GitHub issue.
       placeholder: Name, affiliation, GitHub handle
     validations:
       required: false
