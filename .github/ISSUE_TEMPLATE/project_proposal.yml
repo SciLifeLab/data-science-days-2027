@@ -23,7 +23,6 @@ body:
     attributes:
       label: Theme
       description: Select the theme that best fits your project. It is fine if your project spans several themes but it will help allocating space at the venue.
-Reproducible workflows & software development
       options:
         - "Reproducible workflows & software development"
         - "AI and automation for data science"
