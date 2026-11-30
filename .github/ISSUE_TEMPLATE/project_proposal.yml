@@ -3,18 +3,25 @@
 name: Project Proposal
 description: Suggest a project for the hackathon-style breakout sessions during the Data Science Days 2027. 
 
-title: "[Project]: "
+title: "[Project idea]: "
 body:
   - type: markdown
     attributes:
       value: |
         Have an idea for a collaborative project during Data Science Days 2027? We'd love to hear it! Your proposal does not need to be a complete project plan. The aim is to provide a starting point for discussion and collaboration. Note: Only include information suitable for a public GitHub issue.
+
   - type: textarea
     id: summary
     attributes:
       label: Project summary
       description: |
         Briefly describe your project in 3–5 sentences. What problem would it address? What would participants work on together? Who would benefit?
+      placeholder: |
+        Currently, ...
+
+        During the event, we would like to ...
+
+        This would benefit ...
     validations:
       required: true
   
@@ -38,7 +45,11 @@ body:
     attributes:
       label: Expected project outcomes
       description: What tangible results could the group realistically produce by the end of the event? These could include prototypes, software, documentation, workflows or recommendations. 
-      placeholder: E.g. "A GitHub workflow published to the GitHub Actions marketplace."
+      placeholder: |
+        E.g. "A GitHub workflow published to the GitHub Actions marketplace.",
+        - A working prototype of ...
+        - Documentation explaining how to ...
+        - A plan for further development of ...
     validations:
       required: true
 
@@ -49,6 +60,11 @@ body:
       description: |
         Suggest 3–5 concrete activities that participants could work on during the event. This will help the organisers and participants understand the scope of the idea,
         and make it easier to get started.
+      placeholder: |
+        - Review existing tools and approaches.
+        - Implement or improve ...
+        - Test the solution using ...
+        - Document the results and next steps.
     validations:
       required: true
   
@@ -57,6 +73,10 @@ body:
     attributes:
       label: Useful skills and knowledge
       description: What programming languages, tools, technical skills or domain knowledge might be useful? Indicate whether any skills are essential or whether participants can learn as they go.
+      placeholder: |
+        - Helpful: Experience with ...
+        - Helpful: Familiarity with ...
+        - Beginners are welcome.
     validations:
       required: false
 
@@ -65,6 +85,10 @@ body:
     attributes:
       label: Existing resources and starting point
       description: Are there existing repositories, datasets, tools, documentation or previous workshops/instructions that this proposal could build on?
+      placeholder: |
+        - GitHub repository:
+        - Relevant documentation:
+        - Existing tools or datasets:
     validations:
       required: false
 
@@ -73,6 +97,10 @@ body:
     attributes:
       label: Preparation and prerequisites
       description: Is there anything participants should bring or prepare before the event? Are there any software, data or infrastructure access requirements?
+      placeholder: |
+        - Bring an example repository or dataset.
+        - Install the required software.
+        - Arrange access to relevant infrastructure.
     validations:
       required: false
       
@@ -93,6 +121,8 @@ body:
     attributes:
       label: Co-leads or other contacts
       description: List potential collaborators or co-leads, with their permission, or platforms / roles that you would like to be connected with. Only include information suitable for a public GitHub issue.
-      placeholder: Name, affiliation, GitHub handle
+      placeholder: | 
+        - Name, role, platform, GitHub handle
+        - Role(s) in platform A, B, C and Data centre
     validations:
       required: false
