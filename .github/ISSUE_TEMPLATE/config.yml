@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: "#data-science-community"
-    url: "https://scilifelab.slack.com/archives/C0B9C2YDKQR" # change this to the correct one later
-    about: "Slack channel for the Data Science Days 2027 event"
+  - name: "About Data Science Days 2027"
+    url: "https://www.scilifelab.se/event/data-science-days-2027/"
+    about: "Event website with event details and program"
+  - name: "Discuss ideas in #data-science-community"
+    url: "https://scilifelab.slack.com/archives/C0B9C2YDKQR"
+    about: "SciLifeLab Slack channel for the Data Science Days 2027 event"
