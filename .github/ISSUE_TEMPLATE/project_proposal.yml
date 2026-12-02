@@ -8,7 +8,10 @@ body:
   - type: markdown
     attributes:
       value: |
-        Have an idea for a collaborative project during [Data Science Days 2027](https://www.scilifelab.se/event/data-science-days-2027/)? We'd love to hear it! The proposal does not need to be a complete project and will serve as a starting point for discussion and collaboration. Leading up to the event, projects will be selected and developed to be suitable for groups of 6-10 people, connecting peers from across SciLifeLab’s platforms and the Data centre. Note: Only include information suitable for a public GitHub issue.
+        > [!TIP] 
+        > **The proposal does not need to be a complete project** and will serve as a starting point for discussion and collaboration.
+        
+        Have an idea for a collaborative project during [Data Science Days 2027](https://www.scilifelab.se/event/data-science-days-2027/)? We'd love to hear it! Leading up to the event, projects will be selected and developed to be suitable for groups of 6-10 people, connecting peers from across SciLifeLab’s platforms and the Data centre. Note: Only include information suitable for a public GitHub issue.
 
   - type: textarea
     id: summary
