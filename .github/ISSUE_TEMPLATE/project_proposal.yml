@@ -24,13 +24,12 @@ body:
         Briefly describe your project in 3–5 sentences. What problem would it address? What would participants work on together? Who would benefit? What tangible results could the group realistically produce by the end of the event? These could include prototypes, software, documentation, workflows or recommendations. 
       placeholder: |
         Currently, ...
-
+        
         During the event, we would like to ...
-
+        
         This would benefit ...
-
+        
         The result will likely be ...
-      placeholder: |
     validations:
       required: true
   
