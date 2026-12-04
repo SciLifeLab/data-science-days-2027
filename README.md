@@ -7,7 +7,7 @@ Data Science Days is a hackathon-style event that brings together people who dev
 1. **Cross-platform data integration & scientific applications**, covering topics such as combining datasets across platforms, multi-omics integration, interoperable analysis pipelines, shared analytical tools and cross-platform proof-of-concept projects
 
 Contribute an idea or collaborate on a topic:\
-https://github.com/orgs/SciLifeLab/projects/3
+https://github.com/SciLifeLab/data-science-days-2027/issues
 
 ## Examples of ideas that could be developed into breakout topics:
 * **[Shared software development practices across SciLifeLab](https://github.com/SciLifeLab/data-science-days-2027/issues/3)**\
