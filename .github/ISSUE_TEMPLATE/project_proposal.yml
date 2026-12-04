@@ -21,13 +21,16 @@ body:
     attributes:
       label: Project summary
       description: |
-        Briefly describe your project in 3–5 sentences. What problem would it address? What would participants work on together? Who would benefit?
+        Briefly describe your project in 3–5 sentences. What problem would it address? What would participants work on together? Who would benefit? What tangible results could the group realistically produce by the end of the event? These could include prototypes, software, documentation, workflows or recommendations. 
       placeholder: |
         Currently, ...
 
         During the event, we would like to ...
 
         This would benefit ...
+
+        The result will likely be ...
+      placeholder: |
     validations:
       required: true
   
@@ -45,19 +48,6 @@ body:
         - "I'm not sure"
     validations:
       required: true
-  
-  - type: textarea
-    id: outcome
-    attributes:
-      label: Expected project outcomes
-      description: What tangible results could the group realistically produce by the end of the event? These could include prototypes, software, documentation, workflows or recommendations. 
-      placeholder: |
-        E.g. "A GitHub workflow published to the GitHub Actions marketplace.",
-        - A working prototype of ...
-        - Documentation explaining how to ...
-        - A plan for further development of ...
-    validations:
-      required: true
 
   - type: textarea
     id: tasks
@@ -73,42 +63,6 @@ body:
         - Document the results and next steps.
     validations:
       required: true
-  
-  - type: textarea
-    id: skills
-    attributes:
-      label: Useful skills and knowledge
-      description: What programming languages, tools, technical skills or domain knowledge might be useful? Indicate whether any skills are essential or whether participants can learn as they go.
-      placeholder: |
-        - Helpful: Experience with ...
-        - Helpful: Familiarity with ...
-        - Beginners are welcome.
-    validations:
-      required: false
-
-  - type: textarea
-    id: references
-    attributes:
-      label: Existing resources and starting point
-      description: Are there existing repositories, datasets, tools, documentation or previous workshops/instructions that this proposal could build on?
-      placeholder: |
-        - GitHub repository:
-        - Relevant documentation:
-        - Existing tools or datasets:
-    validations:
-      required: false
-
-  - type: textarea
-    id: prereq
-    attributes:
-      label: Preparation and prerequisites
-      description: Is there anything participants should bring or prepare before the event? Are there any software, data or infrastructure access requirements?
-      placeholder: |
-        - Bring an example repository or dataset.
-        - Install the required software.
-        - Arrange access to relevant infrastructure.
-    validations:
-      required: false
       
   - type: dropdown
     id: lead
