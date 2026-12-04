@@ -1,0 +1,87 @@
+# Issue template for proposing a project for the Data Science Days 2027.
+---
+name: Group project idea
+description: Suggest a project idea for the hands-on breakout sessions during the Data Science Days 2027 (for groups of up to 6-10 people across SciLifeLab platforms & Data centre).
+
+title: "[Project idea]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Have an idea for a collaborative project during [Data Science Days 2027](https://www.scilifelab.se/event/data-science-days-2027/)?** We'd love to hear it! 
+        
+        Leading up to the event, projects will be selected and developed to be suitable for groups of up to 6-10 people, connecting peers from across SciLifeLab’s platforms and the Data centre. 
+        
+        > [!NOTE]
+        > - _The proposal does not need to be a complete project_ and will serve as a starting point for discussion and collaboration.
+        > - _Only include information suitable for a public GitHub issue._
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Project summary
+      description: |
+        Briefly describe your project in 3–5 sentences. What problem would it address? What would participants work on together? Who would benefit? What tangible results could the group realistically produce by the end of the event? These could include prototypes, software, documentation, workflows or recommendations. 
+      placeholder: |
+        Currently, ...
+        
+        During the event, we would like to ...
+        
+        This would benefit ...
+        
+        The result will likely be ...
+    validations:
+      required: true
+  
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      description: Select the theme that best fits your project (see [description of themes](https://github.com/SciLifeLab/data-science-days-2027/blob/main/README.md)). It is fine if your project overlaps with other themes but please pick one that you think is the most relevant, this will help us allocating it to a room at the venue.
+      options:
+        - "Reproducible workflows & software development"
+        - "AI and automation for data science"
+        - "Data interoperability and metadata harmonisation"
+        - "Shared computational infrastructure and technical solutions"
+        - "Cross-platform data integration and scientific applications"
+        - "I'm not sure"
+    validations:
+      required: true
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Example tasks
+      description: |
+        Suggest 3–5 concrete activities that participants could work on during the event. This will help the organisers and participants understand the scope of the idea,
+        and make it easier to get started.
+      placeholder: |
+        - Review existing tools and approaches.
+        - Implement or improve ...
+        - Test the solution using ...
+        - Document the results and next steps.
+    validations:
+      required: true
+      
+  - type: dropdown
+    id: lead
+    attributes: 
+      label: Would you be willing to lead this project during the event?
+      options:
+        - "Yes, I can lead it"
+        - "Yes, I can co-lead it (name them below)"
+        - "No, I'd like someone else to lead it"
+        - "I’m not sure yet"
+    validations:
+      required: true
+      
+  - type: textarea
+    id: contact
+    attributes:
+      label: Co-leads or other contacts
+      description: List potential collaborators or co-leads, with their permission, or platforms / roles that you would like to be connected with. Only include information suitable for a public GitHub issue.
+      placeholder: | 
+        - Name, role, platform, GitHub handle
+        - Role(s) in platform A, B, C and Data centre
+    validations:
+      required: false
