@@ -1,7 +1,7 @@
 # Issue template for proposing a project for the Data Science Days 2027.
 ---
 name: Group project idea
-description: Suggest a project idea for the hands-on breakout sessions during the Data Science Days 2027—approximately 6h of collaborative work for groups of up to 6-10 people across SciLifeLab platforms & Data centre.
+description: Suggest a project idea for the hands-on breakout sessions during the Data Science Days 2027—roughly six hours of collaborative work for groups of 6-10 people across SciLifeLab platforms & Data centre.
 
 title: "[Project idea]: "
 body:
@@ -14,7 +14,7 @@ body:
         
         > [!NOTE]
         > - _The proposal does not need to be a complete project_ and will serve as a starting point for discussion and collaboration.
-        > - _Participants will have approximately 6 hours_ to work on the projects over the two days and will receive information about the projects in advance
+        > - _Participants will have approximately six hours_ to work on the projects over the two days (3 + 3 hours) and will receive information about the projects in advance
         > - _Only include information suitable for a public GitHub issue._
 
   - type: textarea
