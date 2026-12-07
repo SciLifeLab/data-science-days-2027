@@ -38,7 +38,7 @@ body:
     id: theme
     attributes:
       label: Theme
-      description: Select the theme that best fits your project (see [description of themes](https://github.com/SciLifeLab/data-science-days-2027/blob/main/README.md)). It is fine if your project overlaps with other themes but please pick one that you think is the most relevant, this will help us allocating it to a room at the venue.
+      description: Select the theme that best fits your project (see [description of themes](https://github.com/SciLifeLab/data-science-days-2027/blob/main/README.md)). It is fine if your project overlaps with other themes but please pick one that you think is the most relevant, this will help with allocating it to a room with related projects at the venue.
       options:
         - "Reproducible workflows & software development"
         - "AI and automation for data science"
